@@ -127,7 +127,7 @@ alert.messageLabelFactory = () -> {
 
 ### Header
 
-The header in an [`Alert`](https://api.feathersui.com/current/feathers/controls/Alert.html) component is of type [`Header`](./button-bar.md). Its appearance may be customized globally in a [theme](./themes.md), or it may be customized outside of a theme on an specific, individual [`Alert`](https://api.feathersui.com/current/feathers/controls/Alert.html).
+The header in an [`Alert`](https://api.feathersui.com/current/feathers/controls/Alert.html) component is of type [`Header`](./header.md). Its appearance may be customized globally in a [theme](./themes.md), or it may be customized outside of a theme on an specific, individual [`Alert`](https://api.feathersui.com/current/feathers/controls/Alert.html).
 
 > See [How to use the `Header` component](./header.md#styles) for complete details about which styles are available for the header.
 
